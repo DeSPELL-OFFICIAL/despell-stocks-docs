@@ -10,7 +10,7 @@ This repository has technical documentation only. It holds no application source
 
 ## Demo
 
-A 2-minute demo video is attached to our submission post on X: _(link added after posting)_.
+A short demo video is attached to our submission post on X: https://x.com/DeSpellApp/status/2131741391562961264
 
 The demo shows two flows:
 
