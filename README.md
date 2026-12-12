@@ -1,6 +1,6 @@
 # DeSpell Stocks on Base
 
-DeSpell is an AI wallet. With it, you can buy a basket of Coinbase tokenized stocks on Base from one chat line or one tap, and sign once.
+DeSpell is a chat-based onchain AI service. With it, you can buy a basket of Coinbase tokenized stocks on Base from one chat line or one tap, and sign once.
 
 - Live app: https://app.despell.io/stocks
 - X: [@DeSpellApp](https://x.com/DeSpellApp)
@@ -78,7 +78,7 @@ Base has announced 77 tokenized stocks. DeSpell lists only the ones with enough 
 | Dec 2 | 12 → 43 stocks; stocks with no pool opened on market-maker quotes; 5 more theme buckets (8 in total) |
 | Dec 3 | Requote only the moved stock; buy a theme bucket by name in chat |
 
-DeSpell itself (the AI wallet, swaps and bridges) existed before the campaign. The stock features above are new.
+DeSpell itself (the chat-based onchain AI service, swaps and bridges) existed before the campaign. The stock features above are new.
 
 ## Onchain examples
 
